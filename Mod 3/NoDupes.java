@@ -1,3 +1,10 @@
+//Blaise Johnson
+//Assignment 3.2
+//December 20,2026
+
+
+
+
 import java.util.ArrayList;
 import java.util.Random;
 
